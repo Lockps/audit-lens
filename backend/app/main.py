@@ -4,8 +4,8 @@ from bs4 import BeautifulSoup
 import camelot
 import pandas as pd
 
-from pdfReader.pdf_reader import test_pdf
-from comparePrice.compare_price import test_compare_price
+from app.pdfReader.pdf_reader import test_pdf
+from app.comparePrice.compare_price import test_compare_price
 
 
 app = FastAPI()
